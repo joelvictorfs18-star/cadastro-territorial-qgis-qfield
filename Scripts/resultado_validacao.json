@@ -1,0 +1,47 @@
+{
+  "integridade_sqlite": "ok",
+  "registros": {
+    "distritos": 2,
+    "setores": 4,
+    "quadras": 45,
+    "lotes": 463,
+    "edificacoes": 409,
+    "unidades": 770,
+    "controle_campo": 463
+  },
+  "controle_por_status": {
+    "Finalizado": 116,
+    "Pendente": 116,
+    "Revisar": 115,
+    "Visita realizada": 116
+  },
+  "unidades_territoriais_sem_edificacao": 121,
+  "verificacoes": {
+    "distritos: uuid ausente": 0,
+    "distritos: uuid duplicado": 0,
+    "setores: uuid ausente": 0,
+    "setores: uuid duplicado": 0,
+    "quadras: uuid ausente": 0,
+    "quadras: uuid duplicado": 0,
+    "lotes: uuid ausente": 0,
+    "lotes: uuid duplicado": 0,
+    "edificacoes: uuid ausente": 0,
+    "edificacoes: uuid duplicado": 0,
+    "unidades: uuid ausente": 0,
+    "unidades: uuid duplicado": 0,
+    "controle_campo: uuid ausente": 0,
+    "controle_campo: uuid duplicado": 0,
+    "setores.uuid_distrito: vínculo ausente/inválido": 0,
+    "quadras.uuid_setor: vínculo ausente/inválido": 0,
+    "lotes.uuid_quadra: vínculo ausente/inválido": 0,
+    "edificacoes.uuid_lote: vínculo ausente/inválido": 0,
+    "unidades.uuid_lote: vínculo ausente/inválido": 0,
+    "unidades.uuid_edificacao: vínculo ausente/inválido": 0,
+    "controle_campo.uuid_lote: vínculo ausente/inválido": 0,
+    "unidades: edificação de outro lote": 0,
+    "controle: lotes sem registro": 0,
+    "controle: lotes duplicados": 0,
+    "controle: visita sem data ou visita inválida": 0
+  },
+  "aprovado": true
+}
